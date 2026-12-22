@@ -1,0 +1,103 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+/data/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+
+# =====================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# =====================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# API keys, credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.json
+
+# =====================================
+# NODE / BUN
+# =====================================
+node_modules/
+.npm/
+.pnpm-store/
+bun.lockb
+
+# Build outputs
+dist/
+build/
+coverage/
+.next/
+.expo/
+web-build/
+
+# =====================================
+# PYTHON / CHATASSISTANT
+# =====================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# =====================================
+# DATABASES AND VECTOR STORES
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+chroma/
+chroma_db/
+faiss_index/
+vector_store/
+
+# =====================================
+# LOGS AND TEMPORARY FILES
+# =====================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# =====================================
+# OPERATING SYSTEM / IDE
+# =====================================
+.DS_Store
+.AppleDouble
+Thumbs.db
+
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =====================================
+# MOBILE / ANDROID BUILD OUTPUTS
+# =====================================
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/

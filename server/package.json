@@ -1,0 +1,21 @@
+{
+  "name": "toxicfree-auth-server",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "classify": "bun src/cli-classify.ts",
+    "import:openfoodfacts": "bun src/import-openfoodfacts-duckdb.ts",
+    "download:openfoodfacts": "curl -L --fail --retry 3 https://static.openfoodfacts.org/data/openfoodfacts-products.jsonl.gz -o \"${OPENFOODFACTS_JSONL_PATH:-./data/openfoodfacts-products.jsonl.gz}\"",
+    "diagnose:barcode": "bun src/diagnose-barcode.ts",
+    "import:openbeautyfacts": "bun src/import-openbeautyfacts-duckdb.ts",
+    "download:openbeautyfacts": "curl -L --fail --retry 3 https://static.openbeautyfacts.org/data/openbeautyfacts-products.jsonl.gz -o \"${OPENBEAUTYFACTS_JSONL_PATH:-./data/openbeautyfacts-products.jsonl.gz}\"",
+    "diagnose:ingredients": "bun src/diagnose-ingredients.ts",
+    "optimize:duckdb": "bun src/optimize-duckdb.ts",
+    "diagnose:recommendation": "bun src/diagnose-recommendation.ts"
+  },
+  "dependencies": {
+    "jose": "^6.1.0",
+    "@duckdb/node-api": "1.5.5-r.4"
+  }
+}

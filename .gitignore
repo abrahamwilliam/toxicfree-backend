@@ -1,0 +1,139 @@
+
+# ==========================================
+# ENVIRONMENT VARIABLES / API KEYS / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.json
+
+# ==========================================
+# NODE / BUN
+# ==========================================
+**/node_modules/
+**/.npm/
+**/.cache/
+**/dist/
+**/build/
+**/coverage/
+
+# Keep dependency lockfiles committed
+# bun.lock
+# package-lock.json
+
+# ==========================================
+# DUCKDB DATABASES
+# ==========================================
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+*.duckdb.lock
+
+# DuckDB generated data and temporary files
+**/*.duckdb
+**/*.duckdb.wal
+
+# ==========================================
+# SQLITE / DATABASE FILES
+# ==========================================
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# ==========================================
+# VECTOR DATABASES / RAG
+# ==========================================
+**/chroma_db/
+**/chroma/
+**/faiss_index/
+**/vector_store/
+
+# ==========================================
+# PYTHON / CHATASSISTANT
+# ==========================================
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.ipynb_checkpoints/
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+**/logs/
+npm-debug.log*
+bun-debug.log*
+
+# ==========================================
+# TEMPORARY / ARCHIVES
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.zip
+
+# ==========================================
+# OS / IDE
+# ==========================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==========================================
+# BUILD ARTIFACTS
+# ==========================================
+**/.expo/
+**/android/.gradle/
+**/android/app/build/
+**/ios/Pods/
+**/ios/build/
+
+
+*.duckdb
+*.duckdb.*
+*.sqlite
+*.sqlite3
+*.db
+node_modules/
+
+
+# ToxicFree datasets
+server/data/
+server/backend/data/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# Other databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Dependencies
+**/node_modules/
+**/.venv/
